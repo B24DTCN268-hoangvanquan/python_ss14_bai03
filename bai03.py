@@ -100,23 +100,17 @@ def evaluate_students(student_list):
             rank = get_rank(avg)
             print(f"Mã: {s['student_id']} | Tên: {s['name']} | ĐTB: {avg:.2f} | Xếp loại: {rank}")
 
-# ===== Main Flow =====
 if __name__ == "__main__":
     while True:
-        choice_input = input("""
+        choice = int(input("""
 ===== HỆ THỐNG QUẢN LÝ ĐIỂM THI RIKKEI ACADEMY =====
 1. Hiển thị danh sách học viên
 2. Thêm học viên mới
 3. Cập nhật điểm thi theo mã học viên
 4. Đánh giá học lực của toàn bộ học viên
 5. Thoát chương trình
-Lựa chọn của bạn: """).strip()
+Lựa chọn của bạn: """)).strip()
 
-        if not choice_input.isdigit():
-            print("Lựa chọn không hợp lệ - vui lòng nhập lại!")
-            continue
-
-        choice = int(choice_input)
 
         match choice:
             case 1:
